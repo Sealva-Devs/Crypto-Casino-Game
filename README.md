@@ -2,7 +2,7 @@
 
 Welcome to Crypto Gaming Hub, a modern cryptocurrency casino gaming platform. This platform offers multiple provably fair games including Coinflip, Crash, Mines, and Roulette.  
   
-[Live link](https://www.bet366.casino/)  
+[Live link](https://www.bet366.space/)  
 
 <img width="1912" height="909" alt="Screenshot_29" src="https://github.com/user-attachments/assets/a0b5933b-6626-494e-a80d-346f6572059b" />
 *Main dashboard showing all available games*
